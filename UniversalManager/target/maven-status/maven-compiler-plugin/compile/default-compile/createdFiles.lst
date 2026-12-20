@@ -1,0 +1,12 @@
+com\example\crud\controller\EntityController.class
+com\example\crud\view\MainFrame$1.class
+com\example\crud\view\EntityTableModel.class
+com\example\crud\dao\EntityDAOImpl.class
+com\example\crud\Main.class
+com\example\crud\view\MainFrame.class
+com\example\crud\database\DatabaseConnection.class
+com\example\crud\service\EntityService.class
+com\example\crud\database\ConnectionProvider.class
+com\example\crud\model\Entity.class
+com\example\crud\view\EntityDialog.class
+com\example\crud\dao\EntityDAO.class
